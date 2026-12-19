@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박예담 · 건축공학 포트폴리오</title>
+<meta name="description" content="공정관리·시공·구조를 다루는 건축공학과 박예담의 포트폴리오">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 상단 메뉴 -->
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top">박예담</a>
+  <nav class="nav__links" aria-label="주요 메뉴">
+    <a href="#work">작업</a>
+    <a href="#archive">과제물</a>
+    <a href="#capabilities">역량</a>
+    <a href="#awards">수상</a>
+    <a href="#contact">연락</a>
+  </nav>
+  <a class="nav__cta link-u" href="#contact">연락하기</a>
+  <button class="nav__burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h16M3 15h16"/></svg>
+  </button>
+</header>
+<div class="drawer" id="drawer" hidden>
+  <a href="#work">작업</a><a href="#archive">과제물</a><a href="#capabilities">역량</a><a href="#awards">수상</a><a href="#contact">연락</a>
+</div>
+
+<main id="top">
+
+<!-- 히어로 -->
+<section class="hero">
+  <div class="wrap hero__head">
+    <p class="micro">건축공학과 3학년 · 포트폴리오 2026</p>
+    <h1 class="display">공정과 구조를 읽고,<br>직접 만드는 건축공학도.</h1>
+    <p class="lead">박예담입니다. 건설공정관리·시공·구조 수업의 과제와 직접 만든 구조 시뮬레이터로 제 방식을 보여드립니다.</p>
+  </div>
+
+  <div class="strip" id="strip" aria-label="대표 작업 갤러리 (마우스 휠 또는 드래그로 이동)">
+    <ul class="strip__track" id="track">
+      <li class="card" data-open="gojeok">
+        <div class="card__frame tint-blush"><img src="img/gojeok.jpg" alt="고덕 워커스 Base Camp 포스터" draggable="false"></div>
+        <div class="card__cap"><b>고덕 워커스 Base Camp</b><span>공정관리 · 최우수상</span></div>
+      </li>
+      <li class="card" data-open="ddp">
+        <div class="card__frame tint-sage"><img src="img/ddp.jpg" alt="DDP 외장재 포스터" draggable="false"></div>
+        <div class="card__cap"><b>DDP 외장재 및 설치공법</b><span>시공 · 우수상 · 인기상</span></div>
+      </li>
+      <li class="card" data-open="lakhta">
+        <div class="card__frame tint-stone"><img src="img/lakhta.jpg" alt="Lakhta Center Tower 포스터" draggable="false"></div>
+        <div class="card__cap"><b>Lakhta Center Tower</b><span>구조 · 우수상</span></div>
+      </li>
+      <li class="card card--wide" data-open="forcepath">
+        <div class="card__frame tint-sage"><img src="img/forcepath.png" alt="FORCE PATH 화면" draggable="false"></div>
+        <div class="card__cap"><b>FORCE PATH</b><span>직접 만든 도구 · 장려상</span></div>
+      </li>
+    </ul>
+  </div>
+  <div class="wrap strip__meta">
+    <div class="bar"><i id="bar"></i></div>
+    <span class="micro" id="idx">01 / 04</span>
+    <span class="micro hint">휠 · 드래그</span>
+  </div>
+</section>
+
+<!-- 선택 작업 -->
+<section class="work band" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="micro">01 · 선택 작업</p>
+      <h2 class="h2">네 가지 작업</h2>
+    </div>
+    <div class="grid" id="grid">
+      <div class="col" data-speed="0">
+        <article class="wcard" data-open="gojeok">
+          <div class="card__frame tint-blush"><img src="img/gojeok.jpg" alt="" loading="lazy"></div>
+          <h3>고덕 워커스 Base Camp</h3>
+          <p class="wcard__sum">반도체 현장 옆, 420명이 쓰는 모듈러 숙소를 8개월에 세우는 공정계획.</p>
+          <p class="tags"><span>건설공정관리</span><span>WBS·PERT</span><span>2인 팀</span></p>
+          <p class="badge">제50회 최우수상</p>
+        </article>
+        <article class="wcard" data-open="lakhta">
+          <div class="card__frame tint-stone"><img src="img/lakhta.jpg" alt="" loading="lazy"></div>
+          <h3>Lakhta Center Tower</h3>
+          <p class="wcard__sum">462m 트위스트 초고층의 코어·아웃리거·기초 구조 분석.</p>
+          <p class="tags"><span>건축구조</span><span>초고층</span><span>개인</span></p>
+          <p class="badge">제49회 우수상</p>
+        </article>
+      </div>
+      <div class="col" data-speed="60">
+        <article class="wcard" data-open="ddp">
+          <div class="card__frame tint-sage"><img src="img/ddp.jpg" alt="" loading="lazy"></div>
+          <h3>DDP 외장재 및 설치공법</h3>
+          <p class="wcard__sum">비정형 외피 45,133장의 제작·시공 과정과 현장 하자 조사.</p>
+          <p class="tags"><span>건설시공및공법2</span><span>현장 조사</span><span>3인 팀</span></p>
+          <p class="badge">제50회 우수상 · 인기상</p>
+        </article>
+        <article class="wcard" data-open="forcepath">
+          <div class="card__frame tint-sage"><img src="img/forcepath.png" alt="" loading="lazy"></div>
+          <h3>FORCE PATH</h3>
+          <p class="wcard__sum">하중이 기둥을 타고 흐르고, 지진에 건물이 흔들리는 모습을 조작해 보는 웹 시뮬레이터.</p>
+          <p class="tags"><span>건축물리모델링및유지관리</span><span>웹 도구</span><span>개인</span></p>
+          <p class="badge">제50회 장려상</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 과제물 아카이브 -->
+<section class="gallery" id="archive">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="micro">02 · 과제물</p>
+      <h2 class="h2">과제물 아카이브</h2>
+      <p class="lead">과목별로 모아 봅니다. 이미지를 누르면 크게 열립니다.</p>
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="과목 필터"></div>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</section>
+
+<!-- 역량 -->
+<section class="cap" id="capabilities">
+  <div class="wrap cap__in">
+    <div class="cap__left">
+      <p class="micro">03 · 역량</p>
+      <h2 class="h2">숫자로 계획하고,<br>눈으로 확인합니다.</h2>
+      <p class="lead">공기와 인력을 계산하고, 현장을 직접 보고, 필요하면 도구를 만들어 검증합니다.</p>
+    </div>
+    <ul class="cap__list">
+      <li><span class="micro">공정관리</span><h3>WBS · PERT · 자원 평준화</h3><p>43개 작업을 분류하고 주공정 19개를 찾아, 인력 피크를 54명에서 46명으로 조정했습니다.</p></li>
+      <li><span class="micro">시공·공법</span><h3>외장재 공법과 하자 조사</h3><p>패널 제작·부착 과정을 정리하고, 현장 답사로 줄눈·변색 같은 하자 후보를 확인했습니다.</p></li>
+      <li><span class="micro">구조</span><h3>하중 전달과 구조 시스템 읽기</h3><p>코어·아웃리거·기초로 이어지는 초고층의 하중 흐름을 도면으로 분석했습니다.</p></li>
+      <li><span class="micro">도구 제작</span><h3>FORCE PATH</h3><p>구조 계산 결과로 건물이 움직이는 웹 시뮬레이터를 기획부터 배포까지 혼자 만들었습니다.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 수상·숫자 -->
+<section class="awards band" id="awards">
+  <div class="wrap awards__in">
+    <div>
+      <p class="micro">04 · 수상</p>
+      <h2 class="h2">전시회 수상</h2>
+      <ol class="roster">
+        <li><a href="project.html?p=lakhta"><span>2025</span><b>제49회 동국건축전 · 우수상</b><em>Lakhta Center Tower</em><i aria-hidden="true">→</i></a></li>
+        <li><a href="project.html?p=gojeok"><span>2026</span><b>제50회 동국건축공학전 · 최우수상</b><em>고덕 워커스 Base Camp</em><i aria-hidden="true">→</i></a></li>
+        <li><a href="project.html?p=ddp"><span>2026</span><b>제50회 동국건축공학전 · 우수상, 인기상</b><em>DDP 외장재 및 설치공법</em><i aria-hidden="true">→</i></a></li>
+        <li><a href="project.html?p=forcepath"><span>2026</span><b>제50회 동국건축공학전 · 장려상</b><em>FORCE PATH</em><i aria-hidden="true">→</i></a></li>
+      </ol>
+    </div>
+    <dl class="metrics">
+      <div><dt>수상</dt><dd>4<small>건</small></dd></div>
+      <div><dt>WBS 작업 수</dt><dd>43<small>개</small></dd></div>
+      <div><dt>분석한 패널</dt><dd>45,133<small>장</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 연락 -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="micro">05 · 연락</p>
+    <h2 class="display">함께 일할 현장을<br>찾고 있습니다.</h2>
+    <button class="copy" id="copy" type="button" data-mail="soqt@dgu.ac.kr">
+      <span>soqt@dgu.ac.kr</span>
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="6" y="6" width="9" height="9" rx="1"/><path d="M12 6V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h2"/></svg>
+    </button>
+    <p class="micro sub">누르면 메일 주소가 복사됩니다</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><b>박예담</b><p>동국대학교 건축공학과</p></div>
+    <div><p class="micro">사이트</p><a href="#work">작업</a><a href="#archive">과제물</a><a href="#capabilities">역량</a><a href="#awards">수상</a></div>
+    <div><p class="micro">링크</p><a href="https://force-path.vercel.app" target="_blank" rel="noopener">FORCE PATH</a></div>
+    <p class="foot__c">© 2026 Park Yedam</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lb"><img id="lbImg" alt=""></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite">메일 주소를 복사했습니다</div>
+
+<script src="hover-video.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
